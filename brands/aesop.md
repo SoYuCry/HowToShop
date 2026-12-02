@@ -1,6 +1,8 @@
 # Aesop 伊索
 
-洗手台上的琥珀色瓶子，也是一种气味和空间体验。
+<img src="../assets/logos/aesop.svg" alt="Aesop 伊索 Logo" width="180">
+
+配方、气味与建筑空间结合，形成克制而有文化趣味的个护体验。
 
 初稿更新于 2026-12-03。品类索引为「个护与洗护」。
 
@@ -8,25 +10,31 @@
 
 澳大利亚墨尔本，1987。从墨尔本起步，今天覆盖皮肤、头发、身体护理和个人、家居香氛。品牌资料强调配方研究和门店设计。 [品牌背景](https://www.loreal.com/en/luxe-division/aesop/)
 
-## 怎么理解它的定位
+## 品牌调性与文化背景
 
-高端个护与生活方式方向。编辑理解是，配方、香气、包装和空间设计共同影响使用体验。
+Aesop 将日常护理放进一套完整的感官环境中。门店建筑、文字、容器和香气共同影响体验，其品牌介绍也持续关注文学、设计与艺术。
 
-## 先认识哪些产品
+这种气质让洗手、沐浴与护肤成为家居生活的一部分。不同产品的实际质地与使用感，仍值得分别体验。
+
+## 市场定位
+
+高端个护与生活方式品牌。护理产品、气味以及空间设计之间的联系，是其品牌认知的重要组成。
+
+## 产品与设计语言
 
 **Resurrection 手部清洁与护理**
 
-可从洗手液和手霜入门，分别看清洁后的感受、香气和实际用量。 [产品与系列资料](https://www.aesop.com/hand-body/hand-washes-balms/resurrection-aromatique-hand-wash/BT13.html)
+Resurrection 手部系列将洗手液与手部护理连接起来，香气、质地和琥珀色容器形成相互协调的使用体验，也与品牌的洗手台陈列保持呼应。 [产品与系列资料](https://www.aesop.com/hand-body/hand-washes-balms/resurrection-aromatique-hand-wash/BT13.html)
 
-## 大概多少钱
+## 价格参照
 
 美国官网 Resurrection Aromatique Hand Wash 500 ml 样本 USD 49。
 
 报价采集于 2026-12-03。金额按所链接地区官网展示记录，美元样本以美国官网为参照。中国大陆常见成交价和更完整的品类区间继续补充。[价格资料](https://www.aesop.com/hand-body/hand-washes-balms/resurrection-aromatique-hand-wash/BT13.html)
 
-## 逛店时可以看什么
+## 选款视角
 
-按使用频率估算一瓶能用多久，并查看成分及使用说明。试用时留意自己对香气、清洁感和滋润感的偏好。
+同时考虑质地、香气与使用频率。洗手间、通勤包和旅行中使用的产品，通常有不同的容量与携带需求。
 
 ## 接着看
 

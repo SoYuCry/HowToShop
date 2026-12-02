@@ -1,6 +1,8 @@
 # CELINE 思琳
 
-从一只带有 Triomphe 标识的包，认识整间时装屋。
+<img src="../assets/logos/celine.svg" alt="CELINE 思琳 Logo" width="180">
+
+巴黎日常衣橱，在理性剪裁、资产阶级趣味与摇滚气质之间展开。
 
 初稿更新于 2026-12-03。品类索引为「服饰与包袋」。
 
@@ -8,25 +10,31 @@
 
 法国，1945。由 Céline Vipiana 创立的法国品牌，现属于 LVMH。今天的产品覆盖成衣、皮具、鞋履、配饰和香水。 [品牌背景](https://career.celine.com/fr-fr/details.html?jobId=1098049&jobTitle=CLIENT+ADVISOR)
 
-## 怎么理解它的定位
+## 品牌调性与文化背景
 
-奢侈时装屋。编辑理解是，可以同时看服装轮廓、皮具结构与标识的使用方式，理解不同系列的审美。
+Celine 的当代形象经历过几次清晰的转换。Phoebe Philo 时期以现代女性衣橱和精练廓形受到关注，Hedi Slimane 带入鲜明的摇滚与复古趣味，Michael Rider 的作品则重新连接品牌不同阶段的着装语言。
 
-## 先认识哪些产品
+这也让“Celine 风格”带有明确的时代层次。理解它，可以同时看剪裁、鞋裤比例、皮具，以及整身造型中的配饰密度。 [设计脉络](https://www.vogue.com/brands/celine) · [Rider 的首秀](https://www.vogue.com/article/celines-michael-rider-goes-for-continuity-with-a-twist)
 
-**Triomphe 手袋**
+## 市场定位
 
-Triomphe 同时出现在系列命名、扣件和图案上。阅读名称时，把尺寸、材质和具体款式一起记下来。 [产品与系列资料](https://www.celine.com/en-us/women/handbags/triomphe/)
+奢侈时装屋。其吸引力既来自成衣衣橱的完整性，也来自皮具和配饰的辨识度。不同阶段在简练、复古和装饰之间的侧重点各异。
 
-## 大概多少钱
+## 产品与设计语言
+
+**Triomphe / Luggage / 成衣与鞋履**
+
+Triomphe 的规整轮廓和金属扣件具有复古感，Luggage 的结构更强调包体本身的造型。把皮具与外套、牛仔裤、乐福鞋放在同一套衣橱里看，更容易理解品牌整体的审美。 [当季系列](https://www.celine.com/en-us/women/handbags/triomphe/)
+
+## 价格参照
 
 美国官网样本包括 Teen Triomphe 帆布款 USD 3,800、亮面小牛皮款 USD 4,150。
 
 报价采集于 2026-12-03。金额按所链接地区官网展示记录，美元样本以美国官网为参照。中国大陆常见成交价和更完整的品类区间继续补充。[价格资料](https://www.celine.com/en-us/women/handbags/triomphe/)
 
-## 逛店时可以看什么
+## 选款视角
 
-带着平时的手机、钥匙和钱包试装，再看肩带长度与开合。亮面皮革、帆布和异材质版本分开比较。
+结合自己偏爱的创作时期选款，再看单品与现有衣橱的关系。相同品牌的肩包、宽松外套和修长鞋型，可能分别承担整身造型里的不同角色。
 
 ## 接着看
 

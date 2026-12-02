@@ -2,9 +2,9 @@
 
 HowToShop
 
-逛街时，至少知道自己正在看什么。
+在衣橱、气味与日常物件之间，理解品牌，也发现自己的偏好。
 
-从一件外套、一支香水、一条项链到家里的锅和书架，整理品牌的来历、定位、代表产品与价格参照。你可以按生活场景翻，也可以直接查名字。
+从一件外套、一支香水、一条项链到家里的锅和书架，整理品牌的来历、设计传统、文化气质、产品与价格。你可以按生活场景翻，也可以直接查名字。
 
 ## 怎么读
 
@@ -14,67 +14,67 @@ HowToShop
 
 首版有 **20 篇品牌条目、8 个品类索引**，更新于 2026-12-03。LOEWE 等跨品类品牌共用一篇档案，后续可以从香水、皮具等多个入口访问。
 
-价格部分使用可查到的具体商品样本，多数为美国官网美元价格。凯乐石、Le Labo、MUJI 的数字报价待补。品牌定位中的「编辑理解」是本项目对产品资料的归纳，后续可结合行业报道、实际使用经验继续修订。
+价格部分使用可查到的具体商品样本，多数为美国官网美元价格。凯乐石、Le Labo、MUJI 的数字报价待补。调性与定位是结合品牌资料和时装报道所作的编辑解读，具体到设计时期、产品线与使用场景。
 
 ## 户外与运动
 
-| 品牌 | 来历 | 从什么开始认识 |
+| 品牌 | 来历 | 品牌气质 |
 | --- | --- | --- |
-| [Arc’teryx 始祖鸟](brands/arcteryx.md) | 加拿大，1989 | 把攀登装备的思路穿在身上。 |
-| [KAILAS 凯乐石](brands/kailas.md) | 中国，2003 | 从攀登、徒步到越野跑，先看自己准备怎么动。 |
+| <img src="assets/logos/arcteryx.svg" alt="Arc’teryx 始祖鸟" width="100"> [Arc’teryx 始祖鸟](brands/arcteryx.md) | 加拿大，1989 | 山地技术、精确剪裁与克制外观，延伸到都市衣橱。 |
+| <img src="assets/logos/kailas.png" alt="KAILAS 凯乐石" width="100"> [KAILAS 凯乐石](brands/kailas.md) | 中国，2003 | 攀登与越野跑的运动背景，强调行动、地形与装备感。 |
 
 ## 服饰与包袋
 
-| 品牌 | 来历 | 从什么开始认识 |
+| 品牌 | 来历 | 品牌气质 |
 | --- | --- | --- |
-| [CELINE 思琳](brands/celine.md) | 法国，1945 | 从一只带有 Triomphe 标识的包，认识整间时装屋。 |
-| [GUCCI 古驰](brands/gucci.md) | 意大利佛罗伦萨，1921 | 双 G、织带、绗缝，是认识它的几个入口。 |
-| [Louis Vuitton 路易威登](brands/louis-vuitton.md) | 法国巴黎，1854 | 从旅行箱出发，理解今天的包袋和旅行用品。 |
-| [Balenciaga 巴黎世家](brands/balenciaga.md) | 西班牙圣塞巴斯蒂安，1917 | 认识它，可以从夸张的比例和轮廓开始。 |
+| <img src="assets/logos/celine.svg" alt="CELINE 思琳" width="100"> [CELINE 思琳](brands/celine.md) | 法国，1945 | 巴黎日常衣橱，在理性剪裁、资产阶级趣味与摇滚气质之间展开。 |
+| <img src="assets/logos/gucci.svg" alt="GUCCI 古驰" width="100"> [GUCCI 古驰](brands/gucci.md) | 意大利佛罗伦萨，1921 | 意大利式华丽、复古趣味，以及持续变化的欲望表达。 |
+| <img src="assets/logos/louis-vuitton.svg" alt="Louis Vuitton 路易威登" width="100"> [Louis Vuitton 路易威登](brands/louis-vuitton.md) | 法国巴黎，1854 | 旅行文化、工坊传统，与大规模当代时装及艺术合作并行。 |
+| <img src="assets/logos/balenciaga.svg" alt="Balenciaga 巴黎世家" width="100"> [Balenciaga 巴黎世家](brands/balenciaga.md) | 西班牙圣塞巴斯蒂安，1917 | 建筑般的廓形实验，以及对日常服装和消费文化的持续重组。 |
 
 ## 香水与家居香氛
 
-| 品牌 | 来历 | 从什么开始认识 |
+| 品牌 | 来历 | 品牌气质 |
 | --- | --- | --- |
-| [LOEWE 罗意威](brands/loewe.md) | 西班牙马德里，1846 | 你可能先闻到它，也可能先看到一只皮包。 |
-| [Diptyque 蒂普提克](brands/diptyque.md) | 法国巴黎，1961 | 一张椭圆标签，把气味、插画和家居物件连在一起。 |
-| [BYREDO](brands/byredo.md) | 瑞典斯德哥尔摩，2006 | 用记忆和故事为一瓶香水命名。 |
-| [Le Labo 勒莱柏](brands/le-labo.md) | 美国纽约，2006 | 像实验室标签一样的瓶贴，是认识它的开头。 |
-| [Jo Malone London 祖·玛珑](brands/jo-malone.md) | 英国，1994 | 从一瓶英伦梨与小苍兰开始认识英式香氛。 |
+| <img src="assets/logos/loewe.svg" alt="LOEWE 罗意威" width="100"> [LOEWE 罗意威](brands/loewe.md) | 西班牙马德里，1846 | 西班牙皮革传统，与当代工艺、雕塑感和艺术趣味结合。 |
+| <img src="assets/logos/diptyque.svg" alt="Diptyque 蒂普提克" width="100"> [Diptyque 蒂普提克](brands/diptyque.md) | 法国巴黎，1961 | 巴黎艺术杂货铺的气质，延伸为气味、图像与家居器物。 |
+| <img src="assets/logos/byredo.svg" alt="BYREDO" width="100"> [BYREDO](brands/byredo.md) | 瑞典斯德哥尔摩，2006 | 简练视觉之下，带有私人记忆与跨文化叙事的香氛表达。 |
+| <img src="assets/logos/le-labo.jpg" alt="Le Labo 勒莱柏" width="100"> [Le Labo 勒莱柏](brands/le-labo.md) | 美国纽约，2006 | 纽约城市气质与工坊式调香叙事，呈现出带有手作感的精致。 |
+| <img src="assets/logos/jo-malone.jpg" alt="Jo Malone London 祖·玛珑" width="100"> [Jo Malone London 祖·玛珑](brands/jo-malone.md) | 英国，1994 | 英式园林、轻盈礼赠与可叠搭的香气衣橱。 |
 
 ## 首饰与腕表
 
-| 品牌 | 来历 | 从什么开始认识 |
+| 品牌 | 来历 | 品牌气质 |
 | --- | --- | --- |
-| [Cartier 卡地亚](brands/cartier.md) | 法国巴黎，1847 | 从螺丝、三环和猎豹这些设计语言认识它。 |
-| [Tiffany & Co. 蒂芙尼](brands/tiffany.md) | 美国纽约，1837 | 从一条心形银牌，看到同一品牌内部很宽的产品跨度。 |
-| [Swarovski 施华洛世奇](brands/swarovski.md) | 奥地利，1895 | 先看切割、色彩与闪光，再读清材质。 |
+| <img src="assets/logos/cartier.svg" alt="Cartier 卡地亚" width="100"> [Cartier 卡地亚](brands/cartier.md) | 法国巴黎，1847 | 法式珠宝的比例、线条与造型感，贯穿首饰和制表。 |
+| <img src="assets/logos/tiffany.svg" alt="Tiffany &amp; Co. 蒂芙尼" width="100"> [Tiffany & Co. 蒂芙尼](brands/tiffany.md) | 美国纽约，1837 | 纽约珠宝传统，兼有浪漫叙事与现代设计。 |
+| <img src="assets/logos/swarovski.svg" alt="Swarovski 施华洛世奇" width="100"> [Swarovski 施华洛世奇](brands/swarovski.md) | 奥地利，1895 | 水晶的光泽、色彩与时装化体积，强调装饰效果。 |
 
 ## 个护与洗护
 
-| 品牌 | 来历 | 从什么开始认识 |
+| 品牌 | 来历 | 品牌气质 |
 | --- | --- | --- |
-| [Aesop 伊索](brands/aesop.md) | 澳大利亚墨尔本，1987 | 洗手台上的琥珀色瓶子，也是一种气味和空间体验。 |
-| [L’Occitane en Provence 欧舒丹](brands/loccitane.md) | 法国普罗旺斯，1976 | 从一支护手霜认识植物、香气与日常护理。 |
+| <img src="assets/logos/aesop.svg" alt="Aesop 伊索" width="100"> [Aesop 伊索](brands/aesop.md) | 澳大利亚墨尔本，1987 | 配方、气味与建筑空间结合，形成克制而有文化趣味的个护体验。 |
+| <img src="assets/logos/loccitane.svg" alt="L’Occitane en Provence 欧舒丹" width="100"> [L’Occitane en Provence 欧舒丹](brands/loccitane.md) | 法国普罗旺斯，1976 | 普罗旺斯的植物与地方感，转化为日常身体护理。 |
 
 ## 旅行与收纳
 
-| 品牌 | 来历 | 从什么开始认识 |
+| 品牌 | 来历 | 品牌气质 |
 | --- | --- | --- |
-| [RIMOWA 日默瓦](brands/rimowa.md) | 德国，1898 | 沟槽外壳让行李箱成了能被认出的日常物件。 |
+| <img src="assets/logos/rimowa.svg" alt="RIMOWA 日默瓦" width="100"> [RIMOWA 日默瓦](brands/rimowa.md) | 德国，1898 | 工业材料与旅行经历结合，把使用痕迹也纳入行李箱的气质。 |
 
 ## 厨房与餐桌
 
-| 品牌 | 来历 | 从什么开始认识 |
+| 品牌 | 来历 | 品牌气质 |
 | --- | --- | --- |
-| [Le Creuset 酷彩](brands/le-creuset.md) | 法国，1925 | 把一口有颜色的锅，放进厨房和餐桌的日常。 |
+| <img src="assets/logos/le-creuset.png" alt="Le Creuset 酷彩" width="100"> [Le Creuset 酷彩](brands/le-creuset.md) | 法国，1925 | 法国厨房传统与鲜明色彩，让炊具进入餐桌和家居陈设。 |
 
 ## 家居与日常
 
-| 品牌 | 来历 | 从什么开始认识 |
+| 品牌 | 来历 | 品牌气质 |
 | --- | --- | --- |
-| [MUJI 无印良品](brands/muji.md) | 日本，1980 | 从一支笔、一只收纳盒，延伸到衣服和床品。 |
-| [IKEA 宜家](brands/ikea.md) | 瑞典，1943 | 先量房间，再打开家具清单。 |
+| <img src="assets/logos/muji.svg" alt="MUJI 无印良品" width="100"> [MUJI 无印良品](brands/muji.md) | 日本，1980 | 日本日常设计中的材料感、秩序与节制。 |
+| <img src="assets/logos/ikea.svg" alt="IKEA 宜家" width="100"> [IKEA 宜家](brands/ikea.md) | 瑞典，1943 | 瑞典日常生活的功能设计，以模块、色彩和完整空间呈现。 |
 
 ## 下一批想逛什么
 
